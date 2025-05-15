@@ -10,6 +10,7 @@ The steps to get this framework ready and to start developing your Telegram Bot 
 The Composer packages into this framework are the following:
 - [`telegram-bot-sdk`](https://github.com/telegram-bot-sdk/telegram-bot-sdk): a PHP Telegram Bot SDK to handle the requests from/to Telegram Bot
 - [`meekro`](https://github.com/SergeyTsalkov/meekrodb): a PHP library to easily interface with Database and SQL queries
+
 <br>
 
 ## 📝 Code style
@@ -29,12 +30,9 @@ The coding style followed in the files of this project (except for the external 
 ## 📐 Architecture
 
 The architecture of the framework is shown in the following diagram and reminds to an [MVC (Model-View-Controller)](https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller):
+![ConditioBot_class_diagram2](https://github.com/user-attachments/assets/9cb2a3af-ddf3-43ad-b889-c3d62518fa63)
 
-(image MVC)
-<br>
-
-A better vision of how this parts are connected is shown in the next class diagram:
-![ConditioBot_class_diagram](https://github.com/user-attachments/assets/0a774b42-9da1-4a60-b87b-ffe234fa0b3c)
+The three white squares are the three architectural components. The controller calls the view to show the "UI" and calls the entities of model to use data from database.
 
 <br>
 
@@ -53,12 +51,14 @@ These are the main folder of the framework:
 - `view/` contains classes to handle the messages shown to the final user on the bot and everything about the "UI" of the bot (messages, emoticons, buttons, etc...)
 
 You can read the folders `entities/`, `view/` and `control/processes/` respectively as the MVC folders.
+
 <br>
 
-Instead, there are the files in the main folder of the framework project:
+Instead, these are the files in the main folder of the framework project:
 - `hook.php` is the file to be setted as Telegram Bot webhook and is the first file to be called for each bot's request
 - `file_to_test_snippets.php` is a simple file to test the server or some specific functionality (can be removed)
 - `composer.json` and `composer.lock` contains the configurations of Composer packages
 - `project_autoloader.php` is the autoloader file that setup the autoloading rules using the class `Psr4AutoloaderClass` (which follows the [PSR-4 standard](https://www.php-fig.org/psr/psr-4/))
+
 <br>
 
