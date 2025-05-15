@@ -10,7 +10,7 @@ Init::initRequestProcessing($development_mode);
 The `Init` class (inside `init/` folder) is made of static methods and attributes. Its purpose is to have a better maintainability and a clearer breakdown of the steps for starting the processing of a bot's request.
 
 Indeed, the content of the `initRequestProcessing($development_mode)` has the following method calls:
-- `initializeConfiguration($development_mode)`: initialize the configuration, better explained in Configuration page (link)
+- `initializeConfiguration($development_mode)`: initialize the configuration, better explained in [[Configuration page|Configuration]]
 - `initializeDatabase()`: initialize the database, through the configuration informations
 - `initializeBotSdk()`: initialize the Telegram Bot SDK object, to read and send the bot's requests
 - `initializeUser()`: initialize the User class, useful to manage the request state
