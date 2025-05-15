@@ -8,6 +8,10 @@ git clone https://github.com/giuseppetrivi/telegram-bot-basic-project-structure.
 ```
 - Create a Telegram Bot via [@BotFather](https://t.me/BotFather) ([here is a simple guide](https://deepakmohansingh.medium.com/how-to-build-a-telegram-bot-using-php-absolute-beginner-guide-f4262174442d)). 
 - Set the webhook to the `hook.php` file and fill the `config.json` file with necessary informations (like Telegram Bot API token).
+- Before every modification, choose your Telegram Bot name and execute the following command (using Git Bash) to change the main namespace name (better explained in Section X), putting it in the place of `<HERE_YOUR_BOT_NAME>`:
+```bash
+find /path/to/folder/project/ -type f -exec sed -i 's/CustomBotName/<HERE_YOUR_BOT_NAME>/g' {} \;
+```
 <br>
 
 The Composer packages into this framework are the following:
