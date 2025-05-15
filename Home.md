@@ -5,7 +5,7 @@ You'll finally understand how to use the framework to easily create complex Tele
 <br>
 <br>
 
-### Understanding the state management problem
+## Understanding the state management problem
 
 When you are dealing with Telegram Bot development, you notice that each bot request is stateless, so every request is new to the Telegram Bot webhook. If you want to create a complex procedure in your Telegram Bot, you need to handle it manually, checking that each request is in the right moment of procedure and responding accordingly, changing the state.
 
