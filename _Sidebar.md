@@ -1,0 +1,8 @@
+[Home](https://google.it)
+[Getting started](https://google.it)
+[Init](https://google.it)
+[Configuration](https://google.it)
+[Rule](https://google.it)
+[Entities](https://google.it)
+[Processes](https://google.it)
+[View](https://google.it)
