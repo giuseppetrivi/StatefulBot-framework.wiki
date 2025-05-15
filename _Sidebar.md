@@ -1,6 +1,6 @@
-[Home](https://google.it) </br>
+[Home](https://google.it)
 
-[Getting started](https://google.it) </br>
+[Getting started](https://google.it)
 
 [Init](https://google.it) </br>
 [Configuration](https://google.it) </br>
