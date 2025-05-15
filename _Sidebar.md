@@ -1,8 +1,8 @@
-[Home](https://google.it)
-[Getting started](https://google.it)
-[Init](https://google.it)
-[Configuration](https://google.it)
-[Rule](https://google.it)
-[Entities](https://google.it)
-[Processes](https://google.it)
-[View](https://google.it)
+[Home](https://google.it) </br>
+[Getting started](https://google.it) </br>
+[Init](https://google.it) </br>
+[Configuration](https://google.it) </br>
+[Rule](https://google.it) </br>
+[Entities](https://google.it) </br>
+[Processes](https://google.it) </br>
+[View](https://google.it) </br>
