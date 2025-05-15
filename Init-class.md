@@ -12,11 +12,11 @@ Indeed, the content of the `initRequestProcessing($development_mode)` has the fo
 - `initializeConfiguration($development_mode)`: initialize the configuration, better explained in Configuration page (link)
 - `initializeDatabase()`: initialize the database, through the configuration informations
 - `initializeBotSdk()`: initialize the Telegram Bot SDK object, to read and send the bot's requests
-- `initializeUser()`: initialize the User class, useful to manage the request status
+- `initializeUser()`: initialize the User class, useful to manage the request state
 - `checkBotAuthorization()`: checks the bot authorization rules
 - `checkUserAuthorization()`: checks the user authorization rules
-- `handleRestartCommand()`: handle the restart command procedure, to reset the bot status
-- `handleCommand()`: handle every request sent to the bot, managing the status
+- `handleRestartCommand()`: handle the restart command procedure, to reset the bot state
+- `handleCommand()`: handle every request sent to the bot, managing the state
 
 
 
