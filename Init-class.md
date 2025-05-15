@@ -5,6 +5,7 @@ After completed the installation of the framework and setted the webhook, every 
 $development_mode = "<SOME_MODE>";
 Init::initRequestProcessing($development_mode);
 ```
+<br>
 
 The `Init` class (inside `init/` folder) is made of static methods and attributes. Its purpose is to have a better maintainability and a clearer breakdown of the steps for starting the processing of a bot's request.
 
