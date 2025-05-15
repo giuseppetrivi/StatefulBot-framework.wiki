@@ -12,6 +12,6 @@ When you are dealing with Telegram Bot development, you notice that each bot req
 Imagine you want to develop a Telegram Bot that asks you for your name, your nickname and your email address, in this specific order, one by one. 
 Starting from a `/start` command, the bot sends you the message `Send your name`, so you send your name `Giuseppe`. When you send your name, the hook basically doesn't know that you are in this specific procedure, but it sees every command as equally new. So you need to keep the state of your procedure and checking it every time a message (or a request, in more general way) is sent to the bot, to check if the message sent is consistent with the specific state of the bot, and then updating the state.
 
-Implementing this logic manually can be challenging, but with this framework is everything automatical. You only need to follow some basic rule I will explain later in this wiki (link!).
+Implementing this logic manually can be challenging, but with this framework does everything automatically. You only need to follow some basic rule I will explain later in this wiki (link!).
 
 
