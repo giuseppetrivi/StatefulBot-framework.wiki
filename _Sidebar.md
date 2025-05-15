@@ -1,6 +1,5 @@
 ### Index of content
 
-
 [1. Home](https://google.it) <br>
 [2. Getting started](https://google.it) <br>
 [3. Init](https://google.it) <br>
