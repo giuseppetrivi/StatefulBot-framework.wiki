@@ -7,7 +7,7 @@ You can eventually add some fields, like API tokens or something similar, and al
 
 This properties are handled by the `ConfigurationHandler` class (inside the `config/` folder), which is a Singleton class to select the correct set of properties based on `$development_mode` parameter, as shown in the following code snippet:
 ```php
-// inside ConfigurationHandler.php
+// inside the config/ConfigurationHandler.php file
 
 public static function setInstance(string $development_mode="production") {
   if (self::$_ClassInstance==null) {
