@@ -32,7 +32,7 @@ The coding style followed in the files of this project (except for the external 
 The architecture of the framework is shown in the following diagram and reminds to an [MVC (Model-View-Controller)](https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller):
 ![ConditioBot_class_diagram2](https://github.com/user-attachments/assets/9cb2a3af-ddf3-43ad-b889-c3d62518fa63)
 
-The three white squares are the three architectural components. The controller calls the view to show the "UI" and calls the entities of model to use data from database.
+The three white squares are the three architectural components. The controller calls the view to show the "UI" and calls the entities of model to use data from database, Telegram Bot API service and any other external service.
 
 <br>
 
