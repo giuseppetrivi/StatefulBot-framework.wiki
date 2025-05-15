@@ -4,7 +4,7 @@ The steps to get this framework ready and to start developing your Telegram Bot 
 - Download and install [PHP](https://www.php.net/) and [Composer](https://getcomposer.org/) (to update packages). You'll use Composer to eventually update packages.
 - Clone this repository on your server (or locally) with command `git clone https://github.com/giuseppetrivi/telegram-bot-basic-project-structure.git`.
 - Create a Telegram Bot via [@BotFather](https://t.me/BotFather) ([here is an simple guide](https://deepakmohansingh.medium.com/how-to-build-a-telegram-bot-using-php-absolute-beginner-guide-f4262174442d)). 
-- Set the webhook to the `hook.php` file and put your Telegram Bot API Token into the `config.json` file.
+- Set the webhook to the `hook.php` file and fill the `config.json` file with necessary informations (like Telegram Bot API token).
 <br>
 
 The Composer packages into this framework are the following:
