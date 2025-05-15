@@ -1,6 +1,7 @@
 After completed the installation of the framework and setted the webhook, every bot request (for example, a message sent to the bot) will go firstly to the `hook.php` file. This file contains the autoloaders and this command:
 ```php
-// inside file Init.php
+// inside file init/Init.php
+
 $development_mode = "<SOME_MODE>";
 Init::initRequestProcessing($development_mode);
 ```
