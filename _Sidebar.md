@@ -1,6 +1,6 @@
 ### Index of content
 
-[[1. Home|Home]] <br>
+[[1. What is ConditioBot|Home]] <br>
 [[2. Getting started|Getting started]] <br>
 [[3. Init|Init]] <br>
 [[4. Configuration|Configuration]] <br>
