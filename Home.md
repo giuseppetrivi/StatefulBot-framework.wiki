@@ -1,8 +1,7 @@
-🧩 **ConditioBot** is a PHP framework to easily create a Telegram Bot. This framework is **built specifically for state management**.
+🧩 **ConditioBot** is a PHP framework to easily create a Telegram Bot. This framework is **built specifically for [[state management|Home### Understanding the state management problem]]**.
 
-As mentioned in the title, this framework is built on **state management**. 
-
-This wiki will explain the architectural and implementation aspects, guiding you in understanding the framework to enable you to easily create complex Telegram Bots.
+Through this wiki you'll find out how to use it (link), some basic architectural aspects (link) and all the implementation specifications (link). <br>
+You'll finally understand how to use the framework to easily create complex Telegram Bots.
 <br>
 <br>
 
