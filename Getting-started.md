@@ -8,4 +8,4 @@ To use this framework as base for developing your personal Telegram Bots you nee
 
 ## Architecture
 
-### Folder structure
+## Folder structure
