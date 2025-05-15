@@ -5,8 +5,7 @@ The configuration properties are specified inside the `config/config.json` file.
 You need to fill the `config.json` with your informations (database credentials and informations, Telegram Bot API token, and so on). <br>
 You can eventually add some fields, like API tokens or something similar, and also other development mode.
 
-This properties are handled by the `ConfigurationHandler` class inside `config/`, which is a Singleton class to select the correct set of properties based on `$development_mode` parameter.
-
+This properties are handled by the `ConfigurationHandler` class (inside the `config/` folder), which is a Singleton class to select the correct set of properties based on `$development_mode` parameter, as shown in the following code snippet:
 ```php
 // inside ConfigurationHandler.php
 
