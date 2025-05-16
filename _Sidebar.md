@@ -11,7 +11,7 @@
 3. [[Autoloaders|Autoloaders]] <br>
 4. [[Init class|Init class]] <br>
 5. [[Configuration|Configuration]] <br>
-6. [[Rules management|Rule]] <br>
+6. [[Rules management|Rules]] <br>
 7. [[Entities|Entities]] <br>
 8. [[State management|Processes]] <br>
 9. [[View|View]] <br>
