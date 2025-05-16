@@ -1,7 +1,7 @@
-The `entities/` folder should contain operational classes and all the classes to interface with external database or API services. The classes inside this folder can be organized in sub-folders, taking care of declaring the right namespace inside them.
+The `entities/` folder should contain operational classes and all the classes to interface with external database or API services. The classes in this folder can be organized in sub-folders, taking care of declaring the right namespace within them.
 <br> <br>
 
-All this classes can extend the `BaseEntity` class, which is designed to automatically handle the getter and setter methods for the attributes. In practice, if you have a class like this:
+All these classes can extend the `BaseEntity` class, which is designed to automatically handle the getter and setter methods for the attributes. In practice, if you have a class like this:
 ```php
 // inside entities/banking/Transaction.php file
 
@@ -13,7 +13,7 @@ class Transaction extends BaseEntity {
   private string $description;
 }
 ```
-thanks to `BaseEntity` super-class you can automatically invoke getter and setter methods on attributes, without the need to specifiy them every time for every class:
+thanks to `BaseEntity` super-class you can automatically invoke getter and setter methods on attributes, without the need to specify them every time for every class:
 ```php
 // ...
 
