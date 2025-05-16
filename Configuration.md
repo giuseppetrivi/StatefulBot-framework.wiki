@@ -2,14 +2,14 @@ As mentioned in the [[Init class page|Init class]], the first steps in processin
 
 The configuration properties are specified inside the `config/config.json` file. Here you can write different groups of configuration properties, for example one for `production` environment and another one for `testing` environment. This is the meaning of the `$development_mode` value inside the `hook.php` file.
 
-You need to fill the `config.json` with your informations, like Telegram Bot API token first of all, database credentials, and so on... <br>
-You can eventually add some fields, like other API tokens or something similar, and you can also add other development mode.
+You need to fill the `config.json` with your information, like Telegram Bot API token first of all, database credentials, and so on... <br>
+You can eventually add some fields, like other API tokens or something similar, and you can also add other development modes.
 
-> ⚠️ **Important reminder** - the different development mode must have the exact same properties, with the same keys!
+> ⚠️ **Important reminder** - the different development modes must have the exact same properties, with the same keys!
 
 <br>
 
-This properties are handled by the `ConfigurationHandler` class, inside the `config/` folder, which is a [Singleton](https://refactoring.guru/design-patterns/singleton) class to select the right set of properties based on `$development_mode` parameter, as shown in the following code snippet:
+These properties are handled by the `ConfigurationHandler` class, inside the `config/` folder, which is a [Singleton](https://refactoring.guru/design-patterns/singleton) class to select the right set of properties based on `$development_mode` parameter, as shown in the following code snippet:
 ```php
 // inside the ConfigurationHandler class
 
