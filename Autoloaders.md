@@ -4,7 +4,8 @@ There are three autoloaders in this project, that must be called at the beginnin
 - `control/processes_autoloader.php` loads the classes of processes, handled differently from the others
 <br>
 
-To make the `project_autoloader.php` work properly you must meet the [PSR-4 standard](https://www.php-fig.org/psr/psr-4/). This are the main rules:
+To make the `project_autoloader.php` work properly you must meet the [PSR-4 standard](https://www.php-fig.org/psr/psr-4/). <br> 
+These are the main rules:
 - for each new class created, the class name and the file name must be the same:
 ```php
 // inside Transaction.php file
