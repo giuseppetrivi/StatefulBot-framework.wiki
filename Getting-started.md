@@ -10,7 +10,8 @@ git clone https://github.com/giuseppetrivi/telegram-bot-basic-project-structure.
 - Set the webhook to the `hook.php` file and fill the `config.json` file with necessary informations (like Telegram Bot API token).
 - Before making the first changes, choose your Telegram Bot name and execute the following command (using Git Bash) to change the main namespace name (better explained in [[Chapter 3|Autoloaders]]), putting it in the place of `<HERE_YOUR_BOT_NAME>`:
 ```bash
-find /path/to/folder/project/ -type f -exec sed -i 's/CustomBotName/<HERE_YOUR_BOT_NAME>/g' {} \;
+cd /path/to/project/
+find . -type f -not -path ".git" -exec sed -i 's/CustomBotName/<HERE_YOUR_BOT_NAME>/g' {} \;
 ```
 <br>
 
