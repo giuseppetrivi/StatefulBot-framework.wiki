@@ -25,5 +25,6 @@ $_Transaction->getDescription()  // will get the $description parameter of the i
 $_Transaction->setDescription("Car assurance")  // will set the $description parameter of the instance
 ```
 
+This functionality has been implemented via the `__call` magic method provided by PHP.
 <br>
 
