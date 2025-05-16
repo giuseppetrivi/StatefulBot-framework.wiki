@@ -19,7 +19,7 @@ namespace CustomBotName\entities\banking;
 
 class Transaction { ... }
 ```
-The `CustomBotName` is the vendor namespace and should be modified, as explained in the [[installation section|Home#-installation]], before starting developing with the following command, putting your bot name in place of `<HERE_YOUR_BOT_NAME>`:
+The `CustomBotName` is the vendor namespace and should be modified, as explained in the [[installation section|Getting-started#%EF%B8%8F-installation)]], before starting developing with the following command, putting your bot name in place of `<HERE_YOUR_BOT_NAME>`:
 ```bash
 cd /path/to/project/
 find . -type f -not -path ".git" -exec sed -i 's/CustomBotName/<HERE_YOUR_BOT_NAME>/g' {} \;
@@ -27,4 +27,4 @@ find . -type f -not -path ".git" -exec sed -i 's/CustomBotName/<HERE_YOUR_BOT_NA
 
 <br>
 
-The 
+> to be continued (explain the processes_autoloader.php)
