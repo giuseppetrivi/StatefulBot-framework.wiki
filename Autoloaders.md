@@ -1,4 +1,4 @@
-There are three autoloaders in this project, that must be called at the beginning of the webhook file (`hook.php`):
+There are three autoloaders in this project that must be called at the beginning of the webhook file (`hook.php`):
 - `vendor/autoload.php` loads the Composer's libraries and all their classes
 - `project_autoloader.php` loads all the classes of the project except for the `control/` classes
 - `control/processes_autoloader.php` loads the classes of processes, handled differently from the others
