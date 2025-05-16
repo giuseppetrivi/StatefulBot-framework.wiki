@@ -7,7 +7,7 @@ The steps to get this framework ready and to start developing your Telegram Bot 
 git clone https://github.com/giuseppetrivi/telegram-bot-basic-project-structure.git
 ```
 - Create a Telegram Bot via [@BotFather](https://t.me/BotFather) ([here is a simple guide](https://deepakmohansingh.medium.com/how-to-build-a-telegram-bot-using-php-absolute-beginner-guide-f4262174442d)). 
-- Set the webhook to the `hook.php` file and fill the `config.json` file with necessary informations (like Telegram Bot API token).
+- Set the webhook to the `hook.php` file and fill the `config.json` file with necessary information (like Telegram Bot API token).
 - Before making the first changes, choose your Telegram Bot name and execute the following command (using Git Bash) to change the main namespace name (better explained in [[Chapter 3|Autoloaders]]), putting it in the place of `<HERE_YOUR_BOT_NAME>`:
 ```bash
 cd /path/to/project/
@@ -39,7 +39,7 @@ The code style followed in the files of this project (except for the external li
 
 ## 📐 Architecture
 
-The architecture of the framework is shown in the following diagram and reminds to an [MVC (Model-View-Controller)](https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller). The three white squares are the three architectural main components: the controller (in the middle) calls the view (left) to show the "UI" and calls the entities of model (right) to use data from database, Telegram Bot API service and any other external service (low, outside the box). <br>
+The architecture of the framework is shown in the following diagram and resembles an [MVC (Model-View-Controller)](https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller). The three white squares are the three architectural main components: the controller (in the middle) calls the view (left) to show the "UI" and calls the entities of model (right) to use data from database, Telegram Bot API service and any other external service (low, outside the box). <br>
 The `ConfigurationHandler` class is where the configuration properties are handled ([[Chapter 5|Configuration]]) and the `Init` class is the class where the request's processing starts ([[Chapter 4|Init class]]).
 
 <img src="https://github.com/user-attachments/assets/9cb2a3af-ddf3-43ad-b889-c3d62518fa63" width="80%">
@@ -56,7 +56,7 @@ These are the main folders of the framework project:
 - `entities/` contains classes that communicate with external services (like APIs or a database), or classes that implements some specific objects
 - `exceptions/` contains custom exceptions
 - `init/` contains the `Init` class, where the request's processing starts
-- `logs/` is a folder to store logs (need to be set by the server as a default class)
+- `logs/` is a folder to store logs
 - `vendor/` contains Composer's downloaded packages
 - `view/` contains classes to handle the messages shown to the final user on the bot and everything about the "UI" of the bot (messages, emoticons, buttons, etc...)
 
@@ -65,10 +65,10 @@ You can read the folders `entities/`, `view/` and `control/processes/` respectiv
 <br>
 
 Instead, these are the files in the main folder of the framework project:
-- `hook.php` is the file to be setted as Telegram Bot webhook and is the first file to be called for each bot's request
+- `hook.php` is the file to be set as Telegram Bot webhook and is the first file to be called for each bot's request
 - `file_to_test_snippets.php` is a simple file to test the server or some specific functionality \[*not necessary*]
-- `composer.json` and `composer.lock` contains the configurations of Composer packages
-- `project_autoloader.php` is the autoloader file that setup the autoloading rules using the class `Psr4AutoloaderClass`, which follows the [PSR-4 standard](https://www.php-fig.org/psr/psr-4/)
+- `composer.json` and `composer.lock` contain the configurations of Composer packages
+- `project_autoloader.php` is the autoloader file that sets up the autoloading rules using the class `Psr4AutoloaderClass`, which follows the [PSR-4 standard](https://www.php-fig.org/psr/psr-4/)
 
 <br>
 
