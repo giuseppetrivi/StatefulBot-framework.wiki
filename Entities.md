@@ -25,6 +25,9 @@ $_Transaction->getDescription()  // will get the $description parameter of the i
 $_Transaction->setDescription("Car assurance")  // will set the $description parameter of the instance
 ```
 
-This functionality has been implemented via the `__call` magic method provided by PHP.
+<br>
+
+This functionality has been implemented via the `__call` magic method provided by PHP, which is triggered when invoking inaccessible methods in an object context. So if you need to specify the getter and setter for a specific attribute, the two functions will override the `__call` behavior.
+
 <br>
 
