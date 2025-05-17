@@ -17,9 +17,10 @@ find . -type f -not -path ".git" -exec sed -i 's/CustomBotName/<HERE_YOUR_BOT_NA
 
 ## 📚 Mention to packages used from this project
 
-The Composer packages into this framework are the following:
+The Composer packages in this framework are the following:
 - [`telegram-bot-sdk`](https://github.com/telegram-bot-sdk/telegram-bot-sdk): a PHP Telegram Bot SDK to handle the requests from/to Telegram Bot
 - [`meekro`](https://github.com/SergeyTsalkov/meekrodb): a PHP library to easily interface with database and SQL queries
+- [`phpunit`](https://docs.phpunit.de/en/11.5/): a PHP framework for writing tests and a command-line tool for running these tests
 
 <br>
 
