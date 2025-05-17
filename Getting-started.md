@@ -43,7 +43,7 @@ The code style followed in the files of this project (except for the external li
 The architecture of the framework is shown in the following diagram and resembles an [MVC (Model-View-Controller)](https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller). The three white squares are the three architectural main components: the controller (in the middle) calls the view (left) to show the "UI" and calls the entities of model (right) to use data from database, Telegram Bot API service and any other external service (low, outside the box). <br>
 The `ConfigurationHandler` class is where the configuration properties are handled ([[Chapter 5|Configuration]]) and the `Init` class is the class where the request's processing starts ([[Chapter 4|Init class]]).
 
-<img src="https://github.com/user-attachments/assets/9cb2a3af-ddf3-43ad-b889-c3d62518fa63" width="80%">
+<img src="https://github.com/user-attachments/assets/fc18a89d-7471-40e1-b5bb-c0af9d92dfbd" width="80%">
 
 <br><br>
 
