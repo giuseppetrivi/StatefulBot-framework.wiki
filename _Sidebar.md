@@ -8,6 +8,7 @@
  2.2 [[Code style|Getting-started#-code-style]] <br>
  2.3 [[Architecture|Getting-started#-architecture]] <br>
  2.4 [[Folder structure and files|Getting-started#%EF%B8%8F-folder-structure-and-files]] <br>
+
 3. [[Autoloaders|Autoloaders]] <br>
 4. [[Init class|Init class]] <br>
 5. [[Configuration|Configuration]] <br>
