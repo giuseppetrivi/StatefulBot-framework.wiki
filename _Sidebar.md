@@ -15,5 +15,8 @@
 6. [[Rules management|Rules]] <br>
 7. [[Entities|Entities]] <br>
 8. [[State management|State management]] <br>
+ 8.1 [[Underlying logic|State-management#underlying-logic]] <br>
+ 8.2 [[AbstractState class|State-management#abstractstate-class-core-of-the-management]] <br>
+ 8.3 [[Subclasses implementation of AbstractState|State-management#subclasses-implementation-of-abstractstate]] <br>
 9. [[View|View]] <br>
 10. [[Tests|Tests]] <br>
