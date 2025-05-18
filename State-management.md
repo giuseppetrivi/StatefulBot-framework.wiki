@@ -10,8 +10,8 @@
   - [1. `preConditionInput`](#1-preconditioninput)
   - [2. `mainCode`](#2-maincode)
   - [3. `postConditionState`](#3-postconditionstate)
-- [`AbstractState` class: dependencies](#abstractstate-class-dependencies)
-- [Implement subclasses of `AbstractState`](#implement-subclasses-of-abstractstate)
+  - [`AbstractState` class dependencies](#abstractstate-class-dependencies)
+- [Subclasses implementation of `AbstractState`](#subclasses-implementation-of-abstractstate)
   - [States classes autoloading](#states-classes-autoloading)
   - [Why the need to create this special autoloader?](#why-the-need-to-create-this-special-autoloader)
   - [Implementing the states classes](#implement-states-classes)
@@ -125,14 +125,14 @@ However, this method will take the current state and will remove the last part o
 
 ---
 <!-- TOC --><a name="abstractstate-class-dependencies"></a>
-## `AbstractState` class: dependencies
+### `AbstractState` class dependencies
 The constructor of the `AbstractState` class asks for two parameters:
 - `_Bot`, i.e. the object through which you can interact with the methods of the Telegram bot API
 - `_User`, i.e. the object that allows you to manage all information strictly related to the user
 Among the information related to the user, in the `User` class, there is also the management of states, through the `_StateHandler` class attribute, which indicates the object capable of interfacing with the database row to delete, modify and create records about state.
 
-<!-- TOC --><a name="implement-subclasses-of-abstractstate"></a>
-## Implement subclasses of `AbstractState`
+<!-- TOC --><a name="subclasses-implementation-of-abstractstate"></a>
+## Subclasses implementation of `AbstractState`
 There are several considerations to make regarding the implementation of the subclasses of `AbstractState`.
 
 <!-- TOC --><a name="states-classes-autoloading"></a>
