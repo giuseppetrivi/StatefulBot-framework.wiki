@@ -123,7 +123,6 @@ $this->setNextState($this->getPreviousState());
 
 However, this method will take the current state and will remove the last part of the state path, resulting in the name of the statepreceding the current state.
 
----
 <!-- TOC --><a name="abstractstate-class-dependencies"></a>
 ### `AbstractState` class dependencies
 The constructor of the `AbstractState` class asks for two parameters:
@@ -131,6 +130,7 @@ The constructor of the `AbstractState` class asks for two parameters:
 - `_User`, i.e. the object that allows you to manage all information strictly related to the user
 Among the information related to the user, in the `User` class, there is also the management of states, through the `_StateHandler` class attribute, which indicates the object capable of interfacing with the database row to delete, modify and create records about state.
 
+---
 <!-- TOC --><a name="subclasses-implementation-of-abstractstate"></a>
 ## Subclasses implementation of `AbstractState`
 There are several considerations to make regarding the implementation of the subclasses of `AbstractState`.
