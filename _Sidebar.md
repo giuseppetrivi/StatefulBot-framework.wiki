@@ -19,4 +19,4 @@
  8.2 [[AbstractState class|State-management#abstractstate-class-core-of-the-management]] <br>
  8.3 [[Subclasses implementation of AbstractState|State-management#subclasses-implementation-of-abstractstate]] <br>
 9. [[View|View]] <br>
-10. [[Tests|Tests]] <br>
+<!-- 10. [[Tests|Tests]] <br> -->
